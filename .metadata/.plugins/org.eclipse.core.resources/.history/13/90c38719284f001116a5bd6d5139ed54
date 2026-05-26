@@ -1,0 +1,45 @@
+package br.com.guardias.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+	
+  @Controller  
+	public class PaginaController {
+	  
+  
+	   @GetMapping("/")
+	    public String index() {
+	        return "index";
+	    }
+
+	    @GetMapping("/sobrenos")
+	    public String sobrenos() {
+	        return "sobrenos";
+	    }
+	    
+	    @GetMapping("/blog")
+	    public String blog() {
+	    	return "blog";
+	    }
+	    @GetMapping("/galeria")
+	    public String galeria() {
+	    	return "galeria";
+	    }
+	    @GetMapping("/am")
+	    public String am() {
+	    	return "am";
+	    }
+	    @GetMapping("/ce")
+	    public String ce() {
+	    	return "ce";
+	    }
+	    
+  }
+  
+  
+  
+  
+  
+	 
+
+

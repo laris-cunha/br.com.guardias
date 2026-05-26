@@ -1,0 +1,256 @@
+
+/* Glacial Indifference*/
+@font-face {
+    font-family: 'Glacial';
+    src: url('../FONTES/Glacial.Regular.otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Glacial';
+    src: url('../FONTES/Glacial.Bold.otf');
+    font-weight: bold;
+    font-style: normal;
+}
+
+body{
+    background-color: #e9f1fa;
+    font-family: 'Glacial';
+    color: #5b289e;
+    font-size: 120%;
+}
+
+main{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    align-items: center;
+    margin-bottom: 3%;
+    display: flex;
+    flex-direction: column;
+}
+/*************Isso aqui adicona margens sem adicionar margen no destaque**************/
+.area-principal{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/*************APRESENTACAO**************/
+.apresentacao{
+    margin-left: 18.1vw;
+    margin-right: 18.1vw;
+    display: flex;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.apresentacao p{
+    max-width: 100%;
+    padding-top: 7%;
+}
+.apresentacao img{
+    margin-top: 2vw;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    height: auto;
+}
+/*************DESTAQUE**************/
+.destaque{
+    background-color: #afcaf2;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    justify-content: center;
+    width: 100%;
+    padding-top: 2vh;
+    padding-bottom: 2vh;;
+}
+.imgDestaque{
+    margin-left: 18.1vw;
+        min-width: 250px;
+}
+.imgDestaque img{
+    width: 100%;
+    height: 100%;
+    box-shadow: 2px 2px 5px #00000011;
+}
+.txtDestaque{
+    background-color: #ffffff;
+    height:auto;
+    box-shadow: 2px 2px 5px #00000011;
+    margin-right: 18.1vw;
+}
+.txtDestaque h1{
+    padding-bottom: 0;
+    margin-bottom: 0;
+    text-align: center;
+}
+.txtDestaque h2{
+    margin-top: 0;
+    text-align: center;
+    margin: 3vw;
+}
+.txtDestaque p{
+    margin: 3vw;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    text-align: justify;
+}
+.infoDestaque{
+    text-align: end;
+    margin-top: 0;
+    padding-top: 0;
+}
+.infoDestaque h3{
+    margin: 3vW;
+}
+/************* BARRA DE PESQUISA **************/
+.barra-pesquisa form {
+    margin-top: 2vw;
+    display: flex;
+    align-items: center;
+    gap: 0.6vw;
+    padding-left: 3vw;
+}
+.barra-pesquisa input[type="search"] {
+    width: 25vw;
+    height: 2.5vw;
+    padding: 12px 20px;
+    border: 1px solid #5b289e;
+    background-color: #ffffff;
+    outline: none;
+    transition: all 0.3s ease;
+}
+.barra-pesquisa input[type="search"]:focus { /*Quando o campo ta "em foco" tipo sendo usado*/
+    box-shadow: 0 0 6px #5b289e66;
+    width: 30vw; /*Não acredito que isso deu certooooooooo*/
+}
+.barra-pesquisa input[type="search"]:hover {
+    box-shadow: 0 0 6px #5b289e66;
+    width: 30vw; /*Não acredito que isso deu certooooooooo*/
+}
+.barra-pesquisa input[type="search"]::placeholder {
+    color: #5b289e99;
+    font-style:italic;
+    opacity: 0.8;
+}
+.barra-pesquisa button {
+    background-color: #5b289e;
+    color: #ffffff;
+    border: none;
+    padding: 0.6vw 1.5vw; /*altura e depois largura*/
+    font-weight: bold;
+    cursor: pointer;
+    transition: ease-in-out 0.3s;
+}
+.barra-pesquisa button:hover {
+    background-color: #5b289e;
+    transform: translateY(-1px);
+    box-shadow: 5px 5px 6px #5b289e22;
+}
+/************* POSTS **************/
+#principal{
+    margin-top: 4%;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: 2fr 1fr;
+    margin-bottom: 5%;
+    gap: 5%;
+        margin-left: 18.1vw;
+    margin-right: 18.1vw;
+}
+.post-card{
+    margin-bottom: 5%;
+    height: 25vw;
+    width: 100%;
+    position: relative;
+    box-shadow: 2px 2px 5px #00000011;
+}
+.post-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.post-card p{
+    box-sizing: border-box;
+    width: 100%;
+    z-index: 2;
+    position:absolute;
+    text-align: justify;
+    color: #ffffff;
+    padding: 1% 1%;
+    background:linear-gradient(transparent, #1f1f1f); /*cor de cima seguida da de baixo*/
+    bottom: -25px;
+    display: -webkit-box; 
+    -webkit-line-clamp: x; /*número de linhas nas legendas*/
+    /*tinha definido 4 mas nao ficou muito bom, pesquisei e coloquei x e deu certo. Não ousarei mexer...*/
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/************* AGENDA DE EVENTOS **************/
+.barra-lateral{
+
+}
+aside{
+    position: sticky;
+    top: 5.7vw;
+    background-color: #8e6db339;
+    box-shadow: 5px 5px 5px 5px #2100970c;
+    text-align: center;
+    padding: 5%;
+}
+aside ul{
+    list-style: none;
+    align-items: center;
+    background-color: #ffffff51;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    box-shadow: 1px 1px 5px 1px  #2100970c;
+}
+aside img{
+    width: 0vw;
+}
+aside h2{
+}
+aside h3{
+    margin-bottom: 0;
+}
+aside p{
+    margin-top: 0;
+}
+ul{
+    text-align: start;
+}
+li a{
+    text-decoration: none;
+}
+li a:hover{
+    color: #5b289e99;
+    transition: 0.2s;
+}
+li::marker { /**bolinha da agenda de eventos*/
+  font-size: 2.5vw;
+}
+hr { /*linha da agenda de eventos*/
+
+  border-top: 1px solid #ffffff;
+  width: 80%;
+  margin: 10px 0;/*em cima e depois embaixo */
+}
+/************* VER MAIS **************/
+details > summary {
+    list-style: none;
+    color: #8e6db3;
+    text-align: center;
+    cursor: pointer;
+}
+details[open] > summary {
+    display: none;
+}
+details p{
+    color: #8e6db3;
+    text-align: center;
+    cursor: pointer;
+}

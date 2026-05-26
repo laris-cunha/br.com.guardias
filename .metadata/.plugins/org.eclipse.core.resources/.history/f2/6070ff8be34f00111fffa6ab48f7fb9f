@@ -1,0 +1,204 @@
+/* Montserrat */
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../FONTES/Montserrat.Thin250.otf');
+    font-weight: 250;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../FONTES/Montserrat.Light300.otf');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../FONTES/Montserrat.Regular400.otf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../FONTES/Montserrat.SemiBold600.otf');
+    font-weight: 600;
+}
+
+/* RESET */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    top: 0;
+    display: flex;
+    position: sticky;
+    z-index: 5;
+}
+
+header a {
+    text-decoration: none;
+    color: #5b289e;
+    font-weight: bold;
+}
+
+header a:hover {
+    color: #ba9de0;
+}
+
+/* TÍTULO */
+.titulo-site {
+    background-color: #FFFFFF;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    height: 100%;
+    position: relative;
+    z-index: 4;
+    box-shadow: 0 0 0.5vw #12419212;
+    padding: 0.5%;
+}
+
+.titulo-site img {
+    margin: auto;
+    margin-right: 4vw;
+    align-self: center;
+    height: 10vw;
+    min-height: 80%;
+}
+
+.titulo-site section {
+    margin: auto;
+    margin-left: -3vw;
+    text-align: start;
+    font-family: 'Montserrat';
+}
+
+.titulo-site section h1 {
+    margin-top: 0;
+    margin-bottom: 0;
+    text-align: center;
+    color: #8e6db5;
+}
+
+.titulo-site section h2 {
+    margin-top: 0;
+    margin-bottom: 0;
+    text-align: center;
+    font-weight: 300;
+    color: #5b289e;
+}
+
+/* MENU */
+#menu {
+    width: 100%;
+    background-color: #FFFFFF;
+    position: relative;
+    z-index: 3;
+    box-shadow: 0 1 0.5vw #12419212;
+}
+
+#menu ul {
+    height: 2vw;
+    text-align: center;
+    list-style: none;
+    align-content: center;
+}
+
+#menu ul li {
+    display: inline-block;
+    padding-left: 2.5%;
+    padding-right: 2.5%;
+}
+
+.pagina-atual {
+    color: #ba9de0;
+}
+
+/* RODAPÉ */
+#rodape {
+    background-color: #8e6fb3;
+    box-shadow: 0 0 0.5vw #12419241;
+    font-family: 'Glacial';
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+#rodape h4 {
+    margin: 0;
+    color: #ffffff;
+    text-align: center;
+    padding: 0.3%;
+}
+
+#rodape .listra {
+    background-color: #8263a4;
+    padding: 0.5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#rodape .listra img {
+    padding-top: 1%;
+    width: 40%;
+}
+
+#rodape section {
+    display: grid;
+    grid-template-columns: 1fr 0.5fr 1fr;
+    padding: 0.8%;
+    margin: 0;
+}
+
+#rodape section img {
+    margin: auto;
+    margin-right: 4vw;
+    align-self: center;
+    height: 10vw;
+    min-height: 80%;
+}
+
+#rodape section h2 {
+    text-align: left;
+    color: #ffffff;
+    margin-bottom: -0.1vw;
+}
+
+#rodape section a {
+    text-decoration: none;
+    color: #dbd4e1;
+}
+
+#rodape section a:hover {
+    color: #FFFFFF;
+}
+
+#rodape section ul {
+    text-align: left;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#rodape section ul hr {
+    color: #ffffff;
+    border-style: solid;
+    margin-left: 0;
+    width: 1.9vw;
+}
+
+#rodape section ul li {
+    padding-bottom: 0.7%;
+    display: flex;
+}
+
+#icon-rodape {
+    margin-left: 0.1vw;
+    margin-right: 0.5vw;
+    height: 1.5vw;
+    min-height: 1vw;
+}

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardiãs das Águas</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/css/menu.css}">
+</head>
+
+<body>
+
+    <div class="titulo-site">
+        <img th:src="@{/imagens/logo-guardias.png}" alt="logo do grupo Guardiãs das Águas">
+
+        <section>
+            <h1>GUARDIÃS DAS ÁGUAS</h1>
+            <h2>Meninas pelo saneamento</h2>
+        </section>
+    </div>
+
+    <header>
+        <div id="menu">
+            <ul>
+                <li><a class="pagina-atual" th:href="@{/}">INÍCIO</a></li>
+                <li><a th:href="@{/sobrenos}">SOBRE NÓS</a></li>
+                <li><a th:href="@{/galeria}">GALERIA</a></li>
+                <li><a th:href="@{/blog}">BLOG</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sienna-accessibility@latest/dist/sienna-accessibility.umd.js" defer></script>
+
+    <main>
+
+        <section class="banner">
+            <div class="slides">
+
+                <input type="radio" name="radio-btn" id="radio1" checked>
+                <input type="radio" name="radio-btn" id="radio2">
+                <input type="radio" name="radio-btn" id="radio3">
+                <input type="radio" name="radio-btn" id="radio4">
+
+                <div class="imagens-banner first">
+                    <img th:src="@{/imagens/meninas3.png}" alt="Sobre o projeto">
+                    <div class="texto-banner">
+                        <h1>Conheça o Projeto</h1>
+                    </div>
+                </div>
+
+                <div class="imagens-banner">
+                    <img th:src="@{/imagens/previanucleos.jpg}" alt="Galeria">
+                    <div class="texto-banner">
+                        <h1>Mídias e Material Didático</h1>
+                    </div>
+                </div>
+
+                <div class="imagens-banner">
+                    <img th:src="@{/imagens/GuardiasSeminario.png}" alt="Eventos">
+                    <div class="texto-banner">
+                        <h1>Notícias e Eventos</h1>
+                    </div>
+                </div>
+
+                <div class="imagens-banner">
+                    <img th:src="@{/imagens/guardias.jpg}" alt="Inscreva-se">
+                    <div class="texto-banner">
+                        <h1>Seja uma Guardiã</h1>
+                    </div>
+                </div>
+
+                <div class="barra-de-navegacao">
+                    <label for="radio1" class="rolagem-botao"></label>
+                    <label for="radio2" class="rolagem-botao"></label>
+                    <label for="radio3" class="rolagem-botao"></label>
+                    <label for="radio4" class="rolagem-botao"></label>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="previa-projeto">
+            <div class="sobre-projeto">
+
+                <div id="saiba-projeto">
+                    <h1>SOBRE O PROJETO</h1>
+                    <p>
+                        O projeto Guardiãs das Águas promove educação ambiental, pesquisa científica e protagonismo feminino nas áreas de saneamento e recursos hídricos.
+                    </p>
+
+                    <a th:href="@{/sobrenos}">
+                        <button>Saiba mais...</button>
+                    </a>
+                </div>
+
+                <video muted autoplay controls playsinline>
+                    <source th:src="@{/video/GuardiasTwitter.mp4}" type="video/mp4">
+                </video>
+
+            </div>
+        </section>
+
+        <section class="previa-nucleos">
+    <div class="texto">
+        <h1>NÚCLEOS REGIONAIS</h1>
+        <p>Encontre o núcleo mais próximo de você</p>
+    </div>
+
+    <div class="carrossel-nucleos">
+
+        <input type="radio" name="nucleo-radio" id="nucleo1" checked>
+        <input type="radio" name="nucleo-radio" id="nucleo2">
+        <input type="radio" name="nucleo-radio" id="nucleo3">
+
+        <div class="nucleos-conjunto">
+
+            <div class="nucleos-trio">
+                <a href="#" class="nucleo-card"><img th:src="@{/imagens/MG.png}" alt="MG"></a>
+                <a href="#" class="nucleo-card"><img th:src="@{/imagens/PE.png}" alt="PE"></a>
+                <a href="#" class="nucleo-card"><img th:src="@{/imagens/CE.png}" alt="CE"></a>
+            </div>
+
+            <div class="nucleos-trio">
+                <a href="#" class="nucleo-card"><img th:src="@{/imagens/MT.png}" alt="MT"></a>
+                <a href="#" class="nucleo-card"><img th:src="@{/imagens/SE.png}" alt="SE"></a>
+                <a href="#" class="nucleo-card"><img th:src="@{/imagens/RS.png}" alt="RS"></a>
+            </div>
+
+            <div class="nucleos-trio">
+                <a href="#" class="nucleo-card"><img th:src="@{/imagens/MG.png}" alt="MG"></a>
+                <a href="#" class="nucleo-card"><img th:src="@{/imagens/PE.png}" alt="PE"></a>
+                <a href="#" class="nucleo-card"><img th:src="@{/imagens/CE.png}" alt="CE"></a>
+            </div>
+
+        </div>
+
+        <div class="setas-nucleos">
+            <label for="nucleo1" class="seta seta-esquerda">&#10094;</label>
+            <label for="nucleo2" class="seta seta-direita">&#10095;</label>
+        </div>
+
+    </div>
+        </section>
+        <section class="insc-denun">
+        </section>
+
+    <div class="inscricao">
+        <img th:src="@{/icones/Inicio.png}" alt="personagem usando computador">
+        <br>
+
+        <a th:href="@{/sobrenos#conteudo}">
+            <button>Saiba mais...</button>
+        </a>
+
+        <p>
+            Informe-se sobre os requisitos para se inscrever e ser voluntária no projeto Guardiãs das Águas!
+        </p>
+    </div>
+
+    <div class="denuncia">
+        <h1>FAÇA A SUA PARTE!</h1>
+
+        <div class="telefones">
+
+            <div>
+                <h2>Ibama: 0800 061 8080</h2>
+                <p>Para denúncias de desmatamento, incêndio florestal, maus-tratos ou venda ilegal de animais e outros danos ambientais.</p>
+            </div>
+
+            <div>
+                <h2>Polícia Ambiental da PMMG: 0800 940 1133 ou 3235-3117</h2>
+                <p>Para emergências e atividades que põem em risco fauna e flora.</p>
+            </div>
+
+            <div>
+                <h2>Corpo de Bombeiros: 193</h2>
+                <p>Em caso de incêndios ou outras emergências ambientais.</p>
+            </div>
+
+            <details>
+                <summary>Ver mais</summary>
+
+                <div>
+                    <h2>
+                        DMAE: 115 ou (34) 3257-6900
+                        <a href="https://www.uberlandia.mg.gov.br/prefeitura/orgaos-municipais/dmae/fale-com-o-dmae/">
+                            DMAE Prefeitura
+                        </a>
+                    </h2>
+                    <p>Para problemas com água ou esgoto em Uberlândia.</p>
+                </div>
+
+                <div>
+                    <h2>
+                        Agência Nacional de Águas e Saneamento Básico
+                        <a href="https://www.gov.br/ana/pt-br">ANA</a>
+                    </h2>
+                    <p>Responsável pela regulação e fiscalização dos recursos hídricos e saneamento básico no Brasil.</p>
+                </div>
+
+                <div>
+                    <h2>
+                        Companhia de Saneamento de Minas Gerais
+                        <a href="https://www.copasa.com.br/wps/portal/internet/">COPASA</a>
+                    </h2>
+                    <p>Responsável pela prestação de serviços de abastecimento de água e esgoto no estado de Minas Gerais.</p>
+                </div>
+
+            </details>
+
+        </div>
+    </div>
+    
+    <!-- aqui e evento -->
+    
+    <section class="eventos-banco">
+        <h1>EVENTOS</h1>
+
+        <table border="1">
+            <tr>
+                <th>Titulo</th>
+                <th>Data Evento</th>
+                <th>Cidade</th>
+            </tr>
+
+            <tr th:each="eventos : ${lista}">
+                <td th:text="${eventos.titulo}"></td>
+                <td th:text="${eventos.data_evento}"></td>
+                <td th:text="${eventos.cidade}"></td>
+            </tr>
+        </table>
+    </section>
+
+    </main>
+<!-- Fim do evento -->
+    <footer id="rodape">
+
+        <section>
+
+            <img th:src="@{/imagens/logo-guardia-branco.png}" alt="logo branca">
+
+            <nav>
+                <ul>
+                    <h2>Núcleos Regionais</h2>
+                    <hr>
+                    <li><a href="#">Minas Gerais</a></li>
+                    <li><a href="#">Ceará</a></li>
+                    <li><a href="#">Sergipe</a></li>
+                </ul>
+            </nav>
+
+            <nav>
+                <ul>
+                    <h2> Contatos</h2>
+                    <hr>
+
+                    <li>
+                        <img id="icon-rodape" th:src="@{/imagens/instagram-branco.png}">
+                        <a href="https://www.instagram.com/guardias.aguas">@guardias.aguas</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </section>
+
+        <h4>© 2026 Guardiãs das Águas. Todos os direitos reservados.</h4>
+
+        <h4 class="listra">
+            Promovendo o saneamento e o empoderamento feminino na ciência.
+            <img th:src="@{/imagens/patrocinadores-branco.png}">
+        </h4>
+
+    </footer>
+
+</body>
+</html>

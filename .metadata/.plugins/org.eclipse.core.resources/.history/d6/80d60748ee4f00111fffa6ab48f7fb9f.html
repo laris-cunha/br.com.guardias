@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardiãs das Águas</title>
+
+    <link rel="stylesheet" th:href="@{/css/sobre.css}">
+    <link rel="stylesheet" th:href="@{/css/menu.css}">
+</head>
+
+<body>
+
+    <div class="titulo-site">
+        <img th:src="@{/imagens/logo-guardias.png}" alt="logo do grupo Guardiãs das Águas">
+
+        <section>
+            <h1>GUARDIÃS DAS ÁGUAS</h1>
+            <h2>Meninas pelo saneamento</h2>
+        </section>
+    </div>
+
+    <header>
+        <div id="menu">
+            <ul>
+                <li><a th:href="@{/}">INÍCIO</a></li>
+                <li><a class="pagina-atual" th:href="@{/sobrenos}">SOBRE NÓS</a></li>
+                <li><a th:href="@{/galeria}">GALERIA</a></li>
+                <li><a th:href="@{/blog}">BLOG</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <script src="https://cdn.jsdelivr.net/npm/sienna-accessibility@latest/dist/sienna-accessibility.umd.js" defer></script>
+
+    <main>
+
+        <h1>Sobre o Projeto</h1>
+
+        <div class="inicio">
+            <p>
+                O projeto Guardiãs das Águas visa promover uma educação de qualidade
+                para meninas com enfoque no despertar do interesse para questões relacionadas
+                à Engenharia Ambiental, especialmente na qualidade das águas doces e saneamento básico.<br>
+
+                Buscamos inserir meninas e mulheres no meio científico através do desenvolvimento
+                de pesquisas que estimulem conhecimentos em química, física, hidrologia,
+                análise de dados, ecotoxicologia e tecnologia ambiental.<br>
+
+                Nossa missão é empoderar mulheres na ciência e estimular
+                a participação ativa nas comunidades locais.
+            </p>
+
+            <img th:src="@{/imagens/equipe.png}" alt="Equipe">
+        </div>
+
+        <h1>Objetivos</h1>
+
+        <section class="objetivos">
+            <div class="container">
+
+                <div class="lista">
+
+                    <div class="item">
+                        <div class="numero">1</div>
+                        <p>Fortalecer grupos locais de pesquisa em saneamento ambiental.</p>
+                    </div>
+
+                    <div class="item">
+                        <div class="numero">2</div>
+                        <p>Estimular o interesse de meninas pelas áreas de Exatas.</p>
+                    </div>
+
+                    <div class="item">
+                        <div class="numero">3</div>
+                        <p>Formar agentes multiplicadoras nas comunidades.</p>
+                    </div>
+
+                </div>
+
+                <div class="imagem">
+                    <img th:src="@{/icones/Objetivos.png}" alt="Objetivos">
+                </div>
+
+            </div>
+        </section>
+
+        <section class="topo">
+
+            <h1>Conheça nossa missão, visão e valores</h1>
+
+            <div class="cards-topo">
+
+                <div class="card-topo">
+                    <h2>Missão</h2>
+                    <img th:src="@{/icones/Missao.png}" alt="Missão">
+                    <p>Incentivar meninas e mulheres na ciência.</p>
+                </div>
+
+                <div class="card-topo">
+                    <h2>Visão</h2>
+                    <img th:src="@{/icones/Visao.png}" alt="Visão">
+                    <p>Formar lideranças femininas para um futuro sustentável.</p>
+                </div>
+
+                <div class="card-topo">
+                    <h2>Valores</h2>
+                    <img th:src="@{/icones/Valores.png}" alt="Valores">
+                    <p>Ciência, educação ambiental e protagonismo feminino.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+       <section class="equipe">
+
+    <h1>Nossa equipe</h1>
+
+    <div class="card-equipe">
+        <img th:src="@{/imagens/jeamily.png}" alt="Jeamylle">
+
+        <div>
+            <h2>Drª. Jeamylle Nilin</h2>
+            <p>Idealizadora dos projetos Guardiãs do Mar e Guardiãs das Águas.</p>
+            <p>Coordenadora geral e responsável pela articulação das equipes.</p>
+            <p>UFU - Biologia | Uberlândia - MG</p>
+        </div>
+    </div>
+
+    <div class="card-equipe">
+        <img th:src="@{/imagens/claudiene.png}" alt="Claudiene">
+
+        <div>
+            <h2>Dra. Claudiene Santos</h2>
+            <p>Coordenação Direitos Humanos</p>
+            <p>UFU - Pedagogia | Uberlândia - MG</p>
+        </div>
+    </div>
+
+    <div class="grid">
+
+        <section class="linhas">
+
+            <div class="box">
+                <h2>Dra. Janisi Sales Aragão</h2>
+                <p>Coordenação Local</p>
+                <p>IFCE - Eng. Ambiental</p>
+                <p>Juazeiro do Norte - CE</p>
+            </div>
+
+            <div class="box">
+                <h2>Dr. Paulo Sérgio de Carvalho</h2>
+                <p>Coordenação Local</p>
+                <p>UFPE - Zoologia</p>
+                <p>Recife - PE</p>
+            </div>
+
+            <div class="box">
+                <h2>Dra. Zélia Soares Macedo</h2>
+                <p>Coordenação Local</p>
+                <p>UFS - Física</p>
+                <p>Aracaju - SE</p>
+            </div>
+
+        </section>
+
+        <section class="linha-final">
+
+            <div class="box">
+                <h2>Dra. Daniele Caetano da Silva</h2>
+                <p>Coordenação Local</p>
+                <p>UFMT - Eng. Químico</p>
+                <p>Cuiabá - MT</p>
+            </div>
+
+            <div class="box">
+                <h2>Dr. Flávio Manoel R. da Silva Jr.</h2>
+                <p>Coordenação Local</p>
+                <p>FURG - Lic. Ambiental</p>
+                <p>Rio Grande - RS</p>
+            </div>
+
+        </section>
+
+    </div>
+
+   </section>
+   <section class="voluntaria">
+		                <h1>Seja voluntária você também!</h1><br>
+		<div id="conteudo">
+		
+		<div class="texto">
+		
+		<p>
+		Meninas e mulheres do ensino fundamental, médio ou graduação
+		podem se inscrever para atuar em pesquisas sobre saneamento.
+		</p>
+		
+		<p>
+		Se você deseja saber mais sobre o projeto Guardiãs das Águas
+		e como participar, preencha o formulário abaixo.
+		Não é necessário experiência, apenas vontade de transformar o mundo!
+		</p>
+		
+		</div>
+		
+		<div class="lado-direito">
+		
+		<img src="ICONES/Inscrever.png" alt="Meninas"><br>
+		
+		<button><a href="https://docs.google.com/forms/d/e/1FAIpQLSdunjkASJ-OyAWj6yseVW_vPAGdK2N-QPNEYkC3HJ9fF9xCAA/viewform">Inscreva-se</a></button>
+		
+		<p class="info">
+		Acesse o nosso formulário de interesse e junte-se ao projeto!
+		</p>
+		
+		</div>
+		
+		</div>
+		</section>
+		
+		  <div vw class="enabled">
+		    <div vw-access-button class="active"></div>
+		    <div vw-plugin-wrapper>
+		      <div class="vw-plugin-top-wrapper"></div>
+		    </div>
+		  </div>
+		  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+		  <script>
+		    new window.VLibras.Widget('https://vlibras.gov.br/app');
+		  </script>
+		
+		  <h1>Conheça os nomes que apoiam este projeto!</h1>
+		  <div style="text-align: center;">
+		  <img src="Imagens/patroc.png" alt=patrocinadores><br>
+		  </div>
+		
+		</body> <!-- Fim do corpo da página -->
+		<br><br>
+		
+		    </main>
+		    </body>
+		
+		     <footer id="rodape"> <!--RODAPÉ-->
+    <section>
+        <img th:src="@{/imagens/logo-guardia-branco.png}" 
+             alt="logo branca do grupo Guardiãs das Águas">
+
+        <nav>
+            <ul>
+                <h2>Núcleos Regionais</h2>
+                <hr>
+                <li><a href="#">Minas Gerais</a></li>
+                <li><a href="#">Ceará</a></li>
+                <li><a href="#">Sergipe</a></li>
+                <li><a href="#">Pernambuco</a></li>
+                <li><a href="#">Mato Grosso</a></li>
+                <li><a href="#">Rio Grande do Sul</a></li>
+            </ul>
+        </nav>
+
+        <nav>
+            <ul>
+                <h2>Contatos</h2>
+                <hr>
+
+                <li>
+                    <img id="icon-rodape" th:src="@{/imagens/instagram-branco.png}" alt="ícone branco do Instagram">
+                    <a href="https://www.instagram.com/guardias.aguas?igsh=MWxxczNoejc0NzQ3bA%3D%3D">@leatox.ufus</a>
+                </li>
+
+                <li>
+                    <img id="icon-rodape" th:src="@{/imagens/youtube-branco.png}" alt="ícone branco do YouTube">
+                    <a href="https://www.youtube.com/@leatoxufu4347">@guardias.aguas</a>
+                </li>
+
+                <li>
+                    <img id="icon-rodape" th:src="@{/imagens/email-branco.png}" alt="ícone branco de email">
+                    <a href="#">email@gmail.com</a>
+                </li>
+
+                <li>
+                    <img id="icon-rodape" th:src="@{/imagens/megafone.png}" alt="ícone branco de megafone">
+                    <a href="#">Telefones Úteis</a>
+                </li>
+            </ul>
+        </nav>
+    </section>
+
+    <h4>
+        <img th:src="@{/imagens/patrocinadores-branco.png}" alt="Patrocinadores">
+    </h4>
+
+    <h4 class="listra">
+        © 2026 Guardiãs das Águas. Todos os direitos reservados.
+    </h4>
+</footer>
+		</html>
+
+       

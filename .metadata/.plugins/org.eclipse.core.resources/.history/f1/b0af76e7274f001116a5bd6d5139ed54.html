@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardiãs das Águas</title>
+
+    <link rel="stylesheet" th:href="@{/css/sobre.css}">
+    <link rel="stylesheet" th:href="@{/css/menu.css}">
+</head>
+
+<body>
+
+    <div class="titulo-site">
+        <img th:src="@{/imagens/logo-guardias.png}" alt="logo">
+
+        <section>
+            <h1>GUARDIÃS DAS ÁGUAS</h1>
+            <h2>Meninas pelo saneamento</h2>
+        </section>
+    </div>
+
+    <header>
+        <div id="menu">
+            <ul>
+                <li><a th:href="@{/}">INÍCIO</a></li>
+                <li><a class="pagina-atual" th:href="@{/sobrenos}">SOBRE NÓS</a></li>
+                <li><a th:href="@{/galeria}">GALERIA</a></li>
+                <li><a th:href="@{/blog}">BLOG</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+
+        <h1>Sobre o Projeto</h1>
+
+        <div class="inicio">
+            <p>
+                O projeto Guardiãs das Águas visa promover educação ambiental e protagonismo feminino.
+            </p>
+
+            <img th:src="@{/imagens/equipe.png}" alt="Equipe">
+        </div>
+
+        <section class="objetivos">
+
+            <div class="container">
+
+                <div class="lista">
+
+                    <div class="item">
+                        <div class="numero">1</div>
+                        <p>Fortalecer grupos locais de pesquisa.</p>
+                    </div>
+
+                    <div class="item">
+                        <div class="numero">2</div>
+                        <p>Estimular meninas nas áreas de Exatas.</p>
+                    </div>
+
+                    <div class="item">
+                        <div class="numero">3</div>
+                        <p>Formar agentes multiplicadoras.</p>
+                    </div>
+
+                </div>
+
+                <div class="imagem">
+                    <img th:src="@{/icones/Objetivos.png}" alt="Objetivos">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="topo">
+
+            <div class="cards-topo">
+
+                <div class="card-topo">
+                    <h2>Missão</h2>
+                    <img th:src="@{/icones/Missao.png}">
+                </div>
+
+                <div class="card-topo">
+                    <h2>Visão</h2>
+                    <img th:src="@{/icones/Visao.png}">
+                </div>
+
+                <div class="card-topo">
+                    <h2>Valores</h2>
+                    <img th:src="@{/icones/Valores.png}">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="voluntaria" id="conteudo">
+
+            <div class="lado-direito">
+
+                <img th:src="@{/icones/Inscrever.png}" alt="Inscrever">
+
+                <button>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdunjkASJ-OyAWj6yseVW_vPAGdK2N-QPNEYkC3HJ9fF9xCAA/viewform">
+                        Inscreva-se
+                    </a>
+                </button>
+
+            </div>
+
+        </section>
+
+        <div style="text-align:center;">
+            <img th:src="@{/imagens/patroc.png}" alt="Patrocinadores">
+        </div>
+
+    </main>
+
+    <footer id="rodape">
+
+        <section>
+
+            <img th:src="@{/imagens/logo-guardia-branco.png}" alt="logo">
+
+            <nav>
+                <ul>
+                    <h2>Contatos</h2>
+
+                    <li>
+                        <img id="icon-rodape" th:src="@{/imagens/instagram-branco.png}">
+                        <a href="https://www.instagram.com/guardias.aguas">@guardias.aguas</a>
+                    </li>
+
+                    <li>
+                        <img id="icon-rodape" th:src="@{/imagens/youtube-branco.png}">
+                        <a href="#">@guardias.aguas</a>
+                    </li>
+
+                    <li>
+                        <img id="icon-rodape" th:src="@{/imagens/email-branco.png}">
+                        <a href="#">email@gmail.com</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </section>
+
+        <h4>© 2026 Guardiãs das Águas</h4>
+
+    </footer>
+
+</body>
+</html>

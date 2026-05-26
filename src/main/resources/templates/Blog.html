@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardiãs das Águas</title>
+
+    <link rel="stylesheet" th:href="@{/css/blog.css}">
+    <link rel="stylesheet" th:href="@{/css/menu.css}">
+</head>
+
+<body>
+
+    <div class="titulo-site">
+        <img th:src="@{/imagens/logo-guardias.png}" alt="logo do grupo Guardiãs das Águas">
+
+        <section>
+            <h2 class="blog">BLOG</h2>
+            <h1>GUARDIÃS DAS ÁGUAS</h1>
+            <h2>Meninas pelo saneamento</h2>
+        </section>
+    </div>
+
+    <header>
+        <div id="menu">
+            <ul>
+                <li><a th:href="@{/}">INÍCIO</a></li>
+                <li><a th:href="@{/sobrenos}">SOBRE NÓS</a></li>
+                <li><a th:href="@{/galeria}">GALERIA</a></li>
+                <li><a class="pagina-atual" th:href="@{/blog}">BLOG</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- VLIBRAS -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sienna-accessibility@latest/dist/sienna-accessibility.umd.js" defer></script>
+
+    <main>
+
+        <section class="apresentacao">
+            <p>
+                Olá, seja bem-vindo(a)! Nós somos as Guardiãs das Águas.
+                Acompanhe por aqui tudo sobre nossas atividades, pesquisas e ações ambientais.
+                Fique ligada na nossa agenda de eventos! Tem oficinas, rodas de conversa, mutirões e muito mais rolando por aí!
+                Explore, participe e venha cuidar das águas com a gente.
+            </p>
+
+            <img th:src="@{/icones/blog.png}" alt="ícone Página Blog">
+        </section>
+
+        <section class="destaque">
+            <div class="imgDestaque">
+                <img th:src="@{/imagens/adaLovelace.jpg}" alt="Ada Lovelace">
+            </div>
+
+            <div class="txtDestaque">
+                <h1>FUTURAS CIENTISTAS EM...</h1>
+                <h2>Inspirações da semana</h2>
+
+                <p>
+                    Nessa semana cheia de aprendizados conhecemos nomes brilhantes que mudaram a história.
+                    E você, já pensou em ser uma cientista hoje?
+                </p>
+
+                <div class="infoDestaque">
+                    <h3>21/02/2026 - Equipe Instagram</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="area-principal">
+
+            <section class="barra-pesquisa">
+                <form action="#" method="get" role="search">
+                    <input type="search" name="busca"
+                           placeholder="Faça sua pesquisa no blog..."
+                           aria-label="Pesquisar no blog">
+                    <button type="submit">Buscar</button>
+                </form>
+            </section>
+
+            <section id="principal">
+
+                <section class="postagens">
+
+                    <div class="post-card">
+                        <img th:src="@{/imagens/apareceuNaImprensa.png}" alt="Apareceu na Imprensa">
+
+                        <p>
+                            O Guardiãs das Águas foi destaque na imprensa!
+                            Neste Dia Internacional das Meninas Mulheres na Ciência, ficamos muito felizes de ver o nosso trabalho ganhando visibilidade.
+                        </p>
+                    </div>
+
+                    <div class="post-card">
+                        <img th:src="@{/imagens/nucleoUberaba.jpg}" alt="Núcleo Uberaba">
+
+                        <p>
+                            Semana das Profissões da UFTM: O evento teve como objetivo divulgar os cursos de graduação oferecidos pela universidade.
+                        </p>
+                    </div>
+
+                    <details>
+                        <summary>Ver mais...</summary>
+
+                        <div class="post-card">
+                            <img th:src="@{/imagens/mostraExtensionista.png}" alt="Mostra Extensionista">
+
+                            <p>
+                                Guardiãs das Águas participam da Mostra Extensionista da Biologia.
+                            </p>
+                        </div>
+                    </details>
+
+                </section>
+
+                <section class="barra-lateral">
+                    <aside>
+
+                        <img th:src="@{/imagens/logo-guardias.png}" alt="Logo Guardiãs das Águas">
+
+                        <h2>AGENDA DE EVENTOS</h2>
+
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h3>Evento Comunica Ciência</h3>
+                                    <p>12/08/2025</p>
+                                </a>
+                            </li>
+
+                            <hr>
+
+                            <li>
+                                <a href="#">
+                                    <h3>I Mostra de Pesquisa e Extensão</h3>
+                                    <p>02/09/2025</p>
+                                </a>
+                            </li>
+                        </ul>
+
+                    </aside>
+                </section>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer id="rodape">
+
+        <section>
+
+            <img th:src="@{/imagens/logo-guardia-branco.png}" alt="logo branca">
+
+            <nav>
+                <ul>
+                    <h2>Núcleos Regionais</h2>
+                    <hr>
+                    <li><a href="#">Minas Gerais</a></li>
+                    <li><a href="#">Ceará</a></li>
+                    <li><a href="#">Sergipe</a></li>
+                </ul>
+            </nav>
+
+            <nav>
+                <ul>
+                    <h2>Contatos</h2>
+                    <hr>
+
+                    <li>
+                        <img id="icon-rodape" th:src="@{/imagens/instagram-branco.png}">
+                        <a href="https://www.instagram.com/guardias.aguas">@guardias.aguas</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </section>
+
+        <h4>© 2026 Guardiãs das Águas. Todos os direitos reservados.</h4>
+
+        <h4 class="listra">
+            Promovendo o saneamento e o empoderamento feminino na ciência.
+            <img th:src="@{/imagens/patrocinadores-branco.png}">
+        </h4>
+
+    </footer>
+
+</body>
+</html>

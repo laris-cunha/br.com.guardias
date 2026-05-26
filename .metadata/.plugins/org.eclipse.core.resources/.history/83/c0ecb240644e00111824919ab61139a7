@@ -1,0 +1,2 @@
+spring.application.name=br.com.guardias
+serve.port=8080

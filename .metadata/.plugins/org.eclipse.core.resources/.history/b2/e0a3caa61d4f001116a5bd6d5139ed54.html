@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+                    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardiãs das Águas</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/css/menu.css}">
+</head>
+
+<body>
+
+    <div class="titulo-site">
+        <img th:src="@{/imagens/logo-guardias.png}" alt="logo do grupo Guardiãs das Águas">
+
+        <section>
+            <h1>GUARDIÃS DAS ÁGUAS</h1>
+            <h2>Meninas pelo saneamento</h2>
+        </section>
+    </div>
+
+    <header>
+        <div id="menu">
+            <ul>
+                <li><a class="pagina-atual" th:href="@{/}">INÍCIO</a></li>
+                <li><a th:href="@{/sobrenos}">SOBRE NÓS</a></li>
+                <li><a th:href="@{/galeria}">GALERIA</a></li>
+                <li><a th:href="@{/blog}">BLOG</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- VLibras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sienna-accessibility@latest/dist/sienna-accessibility.umd.js" defer></script>
+
+    <main>
+
+        <!-- Banner -->
+        <section class="banner">
+           
+           <div class="slides">
+
+			    <input type="radio" name="radio-btn" id="radio1" checked>
+			    <input type="radio" name="radio-btn" id="radio2">
+			    <input type="radio" name="radio-btn" id="radio3">
+			    <input type="radio" name="radio-btn" id="radio4">
+			
+			    <div class="slide first">
+			        <img th:src="@{/imagens/meninas3.png}" alt="Sobre o projeto"/>
+			
+			        <div class="texto-banner">
+			            <h1>Conheça o Projeto</h1>
+			        </div>
+			    </div>
+			
+			</div>
+           
+           
+           
+           
+           
+           
+
+                <div class="imagens-banner">
+                    <img th:src="@{/imagens/previanucleos.jpg}" alt="Galeria"/>
+                    <div class="texto-banner">
+                        <h1>Mídias e Material Didático</h1>
+                    </div>
+                </div>
+
+                <div class="imagens-banner">
+                    <img th:src="@{/imagens/GuardiasSeminario.png}" alt="Eventos"/>
+                    <div class="texto-banner">
+                        <h1>Notícias e Eventos</h1>
+                    </div>
+                </div>
+
+                <div class="imagens-banner">
+                    <img th:src="@{/imagens/guardias.jpg}" alt="Inscreva-se"/>
+                    <div class="texto-banner">
+                        <h1>Seja uma Guardiã</h1>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sobre -->
+        <section class="previa-projeto">
+            <div class="sobre-projeto">
+
+                <div id="saiba-projeto">
+                    <h1>SOBRE O PROJETO</h1>
+                    <p>
+                        O projeto Guardiãs das Águas promove educação ambiental, pesquisa científica
+                        e protagonismo feminino nas áreas de saneamento e recursos hídricos.
+                    </p>
+
+                    <a th:href="@{/sobrenos}">
+                        <button>Saiba mais...</button>
+                    </a>
+                </div>
+
+                <video muted autoplay controls playsinline>
+                    <source th:src="@{/VIDEO/GuardiasTwitter.mp4}" type="video/mp4">
+                </video>
+
+            </div>
+        </section>
+
+        <!-- Núcleos -->
+        <section class="previa-nucleos">
+            <div class="texto">
+                <h1>NÚCLEOS REGIONAIS</h1>
+                <p>Encontre o núcleo mais próximo de você</p>
+            </div>
+
+            <div class="nucleos-trio">
+
+                <a href="#" class="nucleo-card">
+                    <img th:src="@{/imagens/MG.png}" alt="MG">
+                </a>
+
+                <a href="#" class="nucleo-card">
+                    <img th:src="@{/imagens/PE.png}" alt="PE">
+                </a>
+
+                <a href="#" class="nucleo-card">
+                    <img th:src="@{/imagens/CE.png}" alt="CE">
+                </a>
+
+                <a href="#" class="nucleo-card">
+                    <img th:src="@{/imagens/MT.png}" alt="MT">
+                </a>
+
+                <a href="#" class="nucleo-card">
+                    <img th:src="@{/imagens/SE.png}" alt="SE">
+                </a>
+
+                <a href="#" class="nucleo-card">
+                    <img th:src="@{/imagens/RS.png}" alt="RS">
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Inscrição -->
+        <section class="insc-denun">
+
+            <div class="inscricao">
+                <img th:src="@{/ICONES/Inicio.png}" alt="personagem usando computador">
+
+                <a th:href="@{/sobrenos}">
+                    <button>Saiba mais...</button>
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="rodape">
+
+        <section>
+
+            <img th:src="@{/imagens/logo-guardia-branco.png}" alt="logo branca">
+
+            <nav>
+                <ul>
+                    <h2>Contatos</h2>
+
+                    <li>
+                        <img id="icon-rodape" th:src="@{/imagens/instagram-branco.png}">
+                        <a href="https://www.instagram.com/guardias.aguas">@guardias.aguas</a>
+                    </li>
+
+                    <li>
+                        <img id="icon-rodape" th:src="@{/imagens/youtube-branco.png}">
+                        <a href="https://www.youtube.com">@guardias.aguas</a>
+                    </li>
+
+                    <li>
+                        <img id="icon-rodape" th:src="@{/imagens/email-branco.png}">
+                        <a href="#">email@gmail.com</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </section>
+
+        <h4>© 2026 Guardiãs das Águas</h4>
+
+    </footer>
+
+</body>
+
+</html>
